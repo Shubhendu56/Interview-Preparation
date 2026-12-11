@@ -736,6 +736,6 @@ Grafana
 
 ---
 
-# Beginner Interview Answer
+# Definition
 
 GitOps is a deployment methodology where Git acts as the single source of truth for application and infrastructure configurations. A GitOps tool such as ArgoCD continuously compares the desired state stored in Git with the actual state running in Kubernetes and automatically synchronizes differences. This provides automated deployments, version control, auditing, rollback capability, security, and self-healing.
